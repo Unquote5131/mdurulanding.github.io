@@ -52,3 +52,6 @@ https://github.com/openhackai/OpenHack/releases/download/
 https://github.com/kpolley/redai
 https://crunch.straylabs.ai/v1/traces
 https://gitee.com/ok-helloworld/vibe-pentest
+
+#C&C
+https://www.dal.net/
