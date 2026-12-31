@@ -91,6 +91,7 @@ symantke.com
 entraide-internationale.fr
 
 #C&C
+*.dal.net
 epinfraservices.com
 valetax.com
 drimquop.com
